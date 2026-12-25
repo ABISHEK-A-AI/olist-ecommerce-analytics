@@ -171,6 +171,18 @@ Olist_Ecommerce_Project/
 ├── .gitignore
 └── README.md
 ```
+## 📓 Notebook Guide
+
+The project is organized into four Jupyter Notebooks:
+
+| Notebook | Description |
+|---|---|
+| `01_data_exploration.ipynb` | Explores the datasets, structure, columns, and data quality. |
+| `02_data_cleaning.ipynb` | Handles missing values, duplicates, and data inconsistencies. |
+| `03_data_transformation.ipynb` | Transforms and prepares data for analysis. |
+| `04_business_analysis.ipynb` | Performs business analysis and extracts useful insights. |
+
+Each notebook follows a step-by-step workflow, making the analysis easier to understand and reproduce.
 
 ## ⚙️ 6. Project Workflow
 
@@ -327,6 +339,19 @@ The analysis of the Olist dataset revealed several important insights about over
 
 These findings help evaluate sales performance, customer activity, and delivery efficiency.
 
+## 💡 Business Recommendations
+
+Based on the project analysis, the following areas deserve business attention:
+
+1. **Customer Retention:** Use repeat-purchase analysis to identify opportunities to improve customer loyalty.
+2. **Product Strategy:** Monitor high-performing product categories to support inventory and marketing decisions.
+3. **Seller Performance:** Track seller-level performance to identify operational improvement opportunities.
+4. **Delivery Operations:** Investigate late deliveries and delivery delays to improve the customer experience.
+5. **Customer Satisfaction:** Monitor review scores to identify areas that need service improvements.
+6. **Payment Strategy:** Use payment-method trends to improve the checkout experience.
+
+These are analytical recommendations based on the project scope, not claims of measured business impact.
+
 ## ⚠️ 9. Important Data Considerations
 
 During data exploration, cleaning, and analysis, several data quality issues and analytical limitations were identified.
@@ -409,6 +434,21 @@ Open `sql/business_analysis.sql` and execute the queries using your MySQL client
 The Olist E-Commerce Analytics project demonstrates an end-to-end data analytics workflow using Python, NumPy, Pandas, MySQL, SQL, and Power BI.
 
 Through this project, raw e-commerce data was explored, cleaned, transformed, and analyzed to uncover meaningful business insights.
+
+## 📜 Credits and Acknowledgements
+
+- **Dataset:** Olist Brazilian E-Commerce Public Dataset.
+- **Source:** Kaggle.
+- **Purpose:** Educational and portfolio project for data analytics.
+- **Tools:** Python, NumPy, Pandas, MySQL, SQL, and Power BI.
+
+The dataset is subject to its original license and usage conditions. Please refer to the dataset source for details before redistributing it.
+
+---
+
+## 👨‍💻 Author
+
+Developed as an end-to-end data analytics portfolio project to demonstrate practical skills in data cleaning, transformation, SQL analysis, and business intelligence.
 
 ### 🎯 Key Skills Demonstrated
 
