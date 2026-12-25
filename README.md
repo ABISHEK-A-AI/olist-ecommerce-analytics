@@ -15,7 +15,21 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
 </p>
+## 📑 Table of Contents
 
+- [📌 Project Overview](#-1-project-overview)
+- [🎯 Business Objectives](#-2-business-objectives)
+- [🗂️ Dataset](#️-3-dataset)
+- [🛠️ Technology Stack](#️-4-technology-stack)
+- [📁 Project Structure](#-5-project-structure)
+- [⚙️ Project Workflow](#️-6-project-workflow)
+- [📊 Power BI Dashboard Pages](#-7-power-bi-dashboard-pages)
+- [💡 Key Business Findings](#-8-key-business-findings)
+- [⚠️ Important Data Considerations](#️-9-important-data-considerations)
+- [🚀 How to Reproduce the Project](#-10-how-to-reproduce-the-project)
+- [🏁 Conclusion](#-11-conclusion)
+
+---
 ---
 ## 📌 1. Project Overview
 
