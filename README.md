@@ -1,9 +1,22 @@
-# 📊 Olist E-Commerce Analytics
+<h1 align="center">📊 Olist E-Commerce Analytics</h1>
 
-**An End-to-End Data Analytics Project using Python, NumPy, Pandas, MySQL, SQL, and Power BI.**
+<h3 align="center">
+  End-to-End E-Commerce Data Analytics Project
+</h3>
+
+<p align="center">
+  Transforming raw data into meaningful business insights using Python, NumPy, Pandas, MySQL, SQL, and Power BI.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+</p>
 
 ---
-
 ## 📌 1. Project Overview
 
 This project analyzes the **Olist Brazilian E-Commerce dataset** to understand business performance, customer purchasing behaviour, product performance, seller operations, payment preferences, delivery efficiency, and customer satisfaction.
