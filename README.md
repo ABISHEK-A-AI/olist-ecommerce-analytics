@@ -15,7 +15,7 @@ The project demonstrates an end-to-end data analytics workflow, from raw data ex
 ### 1. Executive Overview
 <h3>1. Executive Overview</h3>
 
-<img src="Screenshots/01_executive_overview.png" width="700">
+<img src="Screenshots/01_executive_overview.png" width="100">
 
 ### 2. Customer Analytics
 ![Customer Analytics](Screenshots/02_customer_analytics.png)
