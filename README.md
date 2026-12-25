@@ -12,13 +12,28 @@ The project demonstrates an end-to-end data analytics workflow, from raw data ex
 
 ## 📸 Power BI Dashboard Preview
 
-### 1. Executive Overview
-<h3>1. Executive Overview</h3>
+## 📸 Power BI Dashboard Preview
 
-<img src="Screenshots/01_executive_overview.png" width="100">
+### 1. Executive Overview
+<img src="Screenshots/01_executive_overview.png" width="350">
 
 ### 2. Customer Analytics
-![Customer Analytics](Screenshots/02_customer_analytics.png)
+<img src="Screenshots/02_customer_analytics.png" width="350">
+
+### 3. Product Analytics
+<img src="Screenshots/03_product_analytics.png" width="350">
+
+### 4. Seller Analytics
+<img src="Screenshots/04_seller_analytics.png" width="350">
+
+### 5. Payment Analytics
+<img src="Screenshots/05_payment_analytics.png" width="350">
+
+### 6. Delivery Analytics
+<img src="Screenshots/06_delivery_analytics.png" width="350">
+
+### 7. Review Analytics
+<img src="Screenshots/07_review_analytics.png" width="350">
 
 ---
 
