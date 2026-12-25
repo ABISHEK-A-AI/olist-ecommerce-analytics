@@ -1,85 +1,58 @@
 # 📊 Olist E-Commerce Analytics
 
+**An End-to-End Data Analytics Project using Python, NumPy, Pandas, MySQL, SQL, and Power BI.**
+
+---
+
 ## 📌 1. Project Overview
 
-This project focuses on analyzing the Brazilian E-Commerce Public Dataset by Olist to understand business performance, customer purchasing behavior, product sales, seller performance, payment patterns, delivery operations, and customer satisfaction.
+This project analyzes the **Olist Brazilian E-Commerce dataset** to understand business performance, customer purchasing behaviour, product performance, seller operations, payment preferences, delivery efficiency, and customer satisfaction.
 
-The project follows an end-to-end data analytics workflow using Python, NumPy, Pandas, SQL, and Power BI.
+The project demonstrates an end-to-end data analytics workflow, from raw data exploration and cleaning to SQL analysis and interactive Power BI dashboards.
 
-The objective is to transform raw, multi-table e-commerce data into structured analytical datasets, perform business analysis, and communicate meaningful insights through interactive dashboards.
+## 🎯 2. Business Objectives
 
-## ⭐ 2. Key Project Highlights
+- Analyze overall sales and order performance.
+- Understand customer purchasing behaviour.
+- Identify top-performing products and categories.
+- Evaluate seller performance.
+- Analyze customer payment preferences.
+- Measure delivery performance.
+- Understand customer satisfaction through reviews.
+- Generate actionable business recommendations.
 
-- 📦 Analyzed approximately 99K+ e-commerce orders.
-- 👥 Explored customer purchasing behavior and repeat customer patterns.
-- 🛍️ Identified top-performing product categories and sellers.
-- 💳 Analyzed payment methods and installment patterns.
-- 🚚 Evaluated delivery performance, delays, and customer locations.
-- ⭐ Examined customer review scores and satisfaction trends.
-- 🧹 Performed data cleaning and transformation using Python, NumPy, and Pandas.
-- 🗄️ Developed SQL queries to answer business questions.
-- 📊 Created a 7-page interactive Power BI dashboard.
+## 🗂️ 3. Dataset
 
-## 🎯 3. Business Objectives
+**Dataset:** Olist Brazilian E-Commerce Public Dataset
 
-The main business objectives of this project are:
+**Source:** [Kaggle – Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-1. Analyze overall e-commerce sales and order performance.
-2. Understand customer purchasing behavior and repeat purchases.
-3. Identify high-performing product categories and products.
-4. Evaluate seller performance and revenue contribution.
-5. Understand payment method preferences and installment patterns.
-6. Analyze delivery performance across different locations.
-7. Evaluate customer satisfaction through review scores.
-8. Convert analytical results into actionable business insights.
+The dataset contains multiple related CSV files, including:
 
-## 🔄 4. Project Workflow
+- 👥 Customers
+- 📦 Orders
+- 🛒 Order Items
+- 💳 Payments
+- ⭐ Reviews
+- 🏷️ Products
+- 🏪 Sellers
+- 📍 Geolocation
+- 🌐 Product Category Translation
 
-This project follows an end-to-end data analytics workflow:
+**📜 License:** The dataset is distributed under a non-commercial ShareAlike license. Review the original license terms before redistributing or using the data commercially.
 
-1. **Data Collection** – Obtained the Brazilian E-Commerce dataset from Olist.
-2. **Data Exploration** – Examined dataset structure, columns, data types, and missing values.
-3. **Data Cleaning** – Investigated missing values, duplicates, inconsistent records, and data quality issues.
-4. **Data Transformation** – Created analytical tables and prepared data for business analysis.
-5. **SQL Analysis** – Executed business queries to identify trends and performance metrics.
-6. **Data Visualization** – Built interactive Power BI dashboards.
-7. **Business Insights** – Interpreted findings to understand customer behavior, sales, and operational performance.
+## 🛠️ 4. Technology Stack
 
-## 📂 5. Dataset Information
+| Technology | Purpose |
+|---|---|
+| 🐍 Python | Data processing and analysis |
+| 🔢 NumPy | Numerical operations |
+| 🐼 Pandas | Data cleaning and transformation |
+| 📓 Jupyter Notebook | Analysis environment |
+| 🗄️ MySQL | Analytical data storage and SQL analysis |
+| 📊 Power BI | Interactive dashboards |
 
-**Dataset:** Brazilian E-Commerce Public Dataset by Olist
-
-**Source:** Olist – Brazilian E-Commerce Public Dataset (Kaggle)
-
-The dataset contains approximately 100K orders from a Brazilian e-commerce marketplace.
-
-It includes multiple related tables covering:
-
-- Customers
-- Orders
-- Order Items
-- Products
-- Sellers
-- Payments
-- Reviews
-- Geolocation
-- Product Category Translation
-
-The dataset contains multiple related tables, making it suitable for relational data analysis and business intelligence.
-
-## 🛠️ 6. Technologies Used
-
-| Technology       | Purpose                                  |
-| ---------------- | ---------------------------------------- |
-| Python           | Data analysis and processing             |
-| NumPy            | Numerical operations                     |
-| Pandas           | Data cleaning and transformation         |
-| SQL              | Business analysis and querying           |
-| Power BI         | Interactive dashboards and visualization |
-| Jupyter Notebook | Development and experimentation          |
-| Git & GitHub     | Version control and project hosting      |
-
-## 📁 7. Project Structure
+## 📁 5. Project Structure
 
 ```text
 Olist_Ecommerce_Project/
@@ -94,192 +67,141 @@ Olist_Ecommerce_Project/
 │   ├── 03_data_transformation.ipynb
 │   └── 04_business_analysis.ipynb
 │
+├── reports/
+│
 ├── sql/
 │   └── business_analysis.sql
 │
 ├── Screenshots/
-│   ├── 01_executive_overview.png
-│   ├── 02_customer_analytics.png
-│   ├── 03_product_analytics.png
-│   ├── 04_seller_analytics.png
-│   ├── 05_payment_analytics.png
-│   ├── 06_delivery_analytics.png
-│   └── 07_review_analytics.png
-│
-├── reports/
 │
 ├── .gitignore
 └── README.md
 ```
 
-## 📸 8. Power BI Dashboard Preview
+## ⚙️ 6. Project Workflow
 
-The project includes seven interactive dashboard pages covering different business areas.
+### 🔍 Step 1: Data Exploration
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td align="center">
-&#x20;     \<h3>1. Executive Overview\</h3>
-&#x20;     \<img src="Screenshots/01_executive_overview\.png" width="350">
-&#x20;   \</td>
-&#x20;   \<td align="center">
-&#x20;     \<h3>2. Customer Analytics\</h3>
-&#x20;     \<img src="Screenshots/02_customer_analytics.png" width="350">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center">
-&#x20;     \<h3>3. Product Analytics\</h3>
-&#x20;     \<img src="Screenshots/03_product_analytics.png" width="350">
-&#x20;   \</td>
-&#x20;   \<td align="center">
-&#x20;     \<h3>4. Seller Analytics\</h3>
-&#x20;     \<img src="Screenshots/04_seller_analytics.png" width="350">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center">
-&#x20;     \<h3>5. Payment Analytics\</h3>
-&#x20;     \<img src="Screenshots/05_payment_analytics.png" width="350">
-&#x20;   \</td>
-&#x20;   \<td align="center">
-&#x20;     \<h3>6. Delivery Analytics\</h3>
-&#x20;     \<img src="Screenshots/06_delivery_analytics.png" width="350">
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center">
-&#x20;     \<h3>7. Review Analytics\</h3>
-&#x20;     \<img src="Screenshots/07_review_analytics.png" width="350">
-&#x20;   \</td>
-&#x20;   \<td>\</td>
-&#x20; \</tr>
-\</table>
+- Loaded multiple CSV datasets using Pandas.
+- Examined dataset dimensions, columns, and data types.
+- Analyzed missing values and duplicate records.
+- Identified primary keys and relationships.
+- Investigated data quality issues.
 
-## 🗄️ 9. SQL Business Analysis
+### 🧹 Step 2: Data Cleaning
 
-SQL was used to answer important business questions through analytical queries.
+- Removed exact duplicate geolocation records.
+- Converted date columns into datetime format.
+- Optimized data types to reduce memory usage.
+- Handled missing values without unnecessary data loss.
+- Checked duplicate records and referential integrity.
+- Investigated timestamp anomalies.
+- Reconciled order item values against payment records.
 
-The `business_analysis.sql` file contains the following analysis:
+### 🔄 Step 3: Data Transformation
 
-1. Monthly Revenue Analysis
-2. Top 10 Customers
-3. Repeat Customer Analysis
-4. Top 10 Product Categories
-5. Seller Performance
-6. Payment Method Analysis
-7. Delivery Performance
-8. Customer Satisfaction
-9. Business KPI Summary
+Created analytical datasets for:
 
-These queries help evaluate business performance and identify important trends.
+- Order Analytics
+- Customer Analytics
+- Product Analytics
+- Category Analytics
+- Seller Analytics
+- Monthly Sales Analytics
+- Payment Analytics
+- Delivery Analytics
+- Review Analytics
 
-## 📈 10. Key Business Findings
+Saved the transformed datasets as CSV files.
 
-The following metrics were obtained during the analysis:
+### 🗄️ Step 4: MySQL Integration
 
-| Business Metric                 |          Result |
-| ------------------------------- | --------------: |
-| Total Orders                    |          99,441 |
-| Total Payment Revenue           | R$16,008,872.12 |
-| Unique Customers                |          96,096 |
-| Delivered Orders                |          96,478 |
-| Average Paid Order Value        |        R$160.99 |
-| Delivery Rate                   |          97.02% |
-| Average Actual Delivery Days    |           12.56 |
-| Average Estimated Delivery Days |           23.74 |
-| Average Delivery Delay          |     -11.18 days |
-| Late Deliveries                 |           7,826 |
+- Connected Python to MySQL using SQLAlchemy and PyMySQL.
+- Created the `olist_analytics` database.
+- Loaded 17 analytical tables into MySQL.
+- Performed business analysis using SQL queries.
 
-### Key Observations
+### 📈 Step 5: Power BI Dashboard
 
-- The dataset contains more than 99K orders.
-- Customer purchasing behavior can be analyzed using customer-level aggregation.
-- Product categories and sellers can be compared based on revenue contribution.
-- Payment analysis reveals differences in payment methods and installment usage.
-- Delivery performance can be evaluated using actual and estimated delivery dates.
-- Customer reviews provide insights into satisfaction patterns.
+Connected Power BI to MySQL and developed seven analytical dashboard pages.
 
-## ⚠️ 11. Data Quality Considerations
+## 📊 7. Power BI Dashboard Pages
 
-Real-world datasets often contain inconsistencies and incomplete information.
+| Dashboard Page | Description |
+|---|---|
+| 📌 Executive Overview | Overall business performance, monthly revenue trends, order status, and category performance. |
+| 👥 Customer Analytics | Customer distribution, repeat customers, and top customers by spending. |
+| 🛍️ Product Analytics | Product revenue, top products, and category performance. |
+| 🏪 Seller Analytics | Seller revenue and delivery performance. |
+| 💳 Payment Analytics | Payment method preferences and installment analysis. |
+| 🚚 Delivery Analytics | Delivery duration, late deliveries, state-level performance, and monthly trends. |
+| ⭐ Review Analytics | Review score distribution, customer sentiment, and monthly satisfaction trends. |
 
-During this project, several data quality considerations were taken into account:
+## 💡 8. Key Business Findings
 
-- Missing values were investigated before handling.
-- Duplicate records were examined.
-- Date columns were converted into appropriate datetime formats.
-- Data types were reviewed and optimized where appropriate.
-- Multiple tables were connected using appropriate keys.
-- Historical customer spending was treated as a spending measure, not predicted Customer Lifetime Value.
-- Product revenue analysis excludes freight charges.
-- Payment methods may overlap because an order can have multiple payment records.
-- Seller delivery rate should not be interpreted as an on-time delivery rate.
-- Data anomalies were retained where appropriate rather than silently removed.
+The following figures were calculated from the analytical dataset:
 
-## 🚀 12. How to Explore This Project
+| Business Metric | Result |
+|---|---:|
+| Total Orders | 99,441 |
+| Total Payment Revenue | R$16,008,872.12 |
+| Unique Customers | 96,096 |
+| Delivered Orders | 96,478 |
+| Average Paid Order Value | R$160.99 |
+| Delivery Rate | 97.02% |
 
-To explore the project locally:
+### 🚚 Delivery Performance
 
-**Step 1:** Clone the repository.
+| Delivery Metric | Result |
+|---|---:|
+| Average Actual Delivery Days | 12.56 |
+| Average Estimated Delivery Days | 23.74 |
+| Average Delivery Delay | -11.18 days |
+| Late Deliveries | 7,826 |
 
-```bash
-git clone https://github.com/ABISHEK-A-AI/olist-ecommerce-analytics.git
-```
+**Key Observation:** A negative average delivery delay indicates that deliveries were completed earlier than the estimated delivery date on average.
 
-**Step 2:** Navigate to the project directory.
+## ⚠️ 9. Important Data Considerations
 
-```bash
-cd olist-ecommerce-analytics
-```
+- Historical customer spending is used as a customer lifetime value proxy; it is not a predictive CLV model.
+- Product revenue represents product prices and excludes freight.
+- Seller delivery rate represents delivered orders divided by unique seller orders; it is not an on-time delivery rate.
+- Payment orders can overlap across payment methods.
+- Customer reviews are order-level ratings, not product-specific ratings.
+- Timestamp anomalies were retained and identified rather than silently corrected.
+- Payment and order item reconciliation revealed mismatches that were preserved for transparency.
 
-**Step 3:** Install the required Python libraries.
+## 🚀 10. How to Reproduce the Project
 
-```bash
-pip install numpy pandas matplotlib seaborn jupyter
-```
+1. Download the Olist dataset from Kaggle.
+2. Place the original CSV files inside `Data/raw/`.
+3. Run the notebooks in numerical order.
+4. Review the processed datasets generated inside `Data/processed/`.
+5. Configure your own MySQL connection.
+6. Create the `olist_analytics` database.
+7. Load the analytical datasets into MySQL.
+8. Execute the SQL analysis queries.
+9. Connect Power BI to your MySQL database.
+10. Explore the seven dashboard pages.
 
-**Step 4:** Obtain the original dataset from the Olist Brazilian E-Commerce Public Dataset on Kaggle.
+**🔐 Important:** Do not upload database passwords, credentials, or other sensitive connection details to GitHub.
 
-**Step 5:** Place the downloaded CSV files inside the `Data/raw/` directory.
+## 🏁 11. Conclusion
 
-**Step 6:** Open Jupyter Notebook.
+This project demonstrates an end-to-end e-commerce analytics workflow using **Python, NumPy, Pandas, MySQL, SQL, and Power BI**.
 
-```bash
-jupyter notebook
-```
+It covers practical data engineering and analytics activities, including:
 
-**Step 7:** Execute the notebooks in the following order:
+- Data quality investigation
+- Memory optimization
+- Data cleaning and transformation
+- Relational database integration
+- SQL-based business analysis
+- Interactive dashboard development
+- Business insights and recommendations
 
-1. `01_data_exploration.ipynb`
-2. `02_data_cleaning.ipynb`
-3. `03_data_transformation.ipynb`
-4. `04_business_analysis.ipynb`
-
-**Step 8:** Explore the SQL queries and Power BI dashboard screenshots.
-
-## 🎓 13. Project Outcome
-
-This project demonstrates practical experience in:
-
-- Working with real-world multi-table datasets.
-- Exploring and cleaning messy data.
-- Performing data transformations using Python, NumPy, and Pandas.
-- Writing SQL queries for business analysis.
-- Understanding business KPIs and analytical metrics.
-- Building interactive dashboards using Power BI.
-- Communicating data-driven business insights.
+The final outcome is a collection of analytical datasets, SQL business queries, and Power BI dashboards that help understand e-commerce business performance.
 
 ---
 
-## 👨‍💻 Author
-
-**Abishek**
-
-Data Analytics | Python | NumPy | Pandas | SQL | Power BI
-
----
-
-\<p align="center">
-&#x20; \<b>Turning Raw Data into Meaningful Business Insights 🚀\</b>
-\</p>
+**⭐ If you find this project interesting, feel free to explore the notebooks, SQL queries, and dashboard screenshots!**
