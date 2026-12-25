@@ -119,6 +119,24 @@ The following technologies were used to build this end-to-end data analytics pro
 | 📊 Power BI | Interactive dashboards and business data visualization |
 | 🔧 Git & GitHub | Version control and project hosting |
 
+## 🗄️ SQL Analysis
+
+The project includes 9 SQL queries covering important e-commerce business metrics and performance indicators.
+
+| No. | Analysis | Business Purpose |
+|---|---|---|
+| 1 | Monthly Revenue Analysis | Understand monthly revenue trends. |
+| 2 | Top 10 Customers | Identify customers with the highest spending. |
+| 3 | Repeat Customer Analysis | Analyze customer retention and repeat purchases. |
+| 4 | Top 10 Product Categories | Identify popular product categories. |
+| 5 | Seller Performance | Evaluate seller-level performance. |
+| 6 | Payment Method Analysis | Understand customer payment preferences. |
+| 7 | Delivery Performance | Analyze order delivery performance. |
+| 8 | Customer Satisfaction | Examine customer review scores. |
+| 9 | Business KPI Summary | Summarize important business metrics. |
+
+**SQL File:** `sql/business_analysis.sql`
+
 ## 📁 5. Project Structure
 
 The repository is organized into separate folders for raw data, processed datasets, analysis notebooks, SQL queries, reports, and dashboard screenshots.
