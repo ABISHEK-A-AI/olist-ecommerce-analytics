@@ -54,7 +54,17 @@ The project demonstrates an end-to-end data analytics workflow, from raw data ex
 </table>
 
 ---
+## ⭐ Key Project Highlights
 
+- 📦 Analyzed approximately 99K+ e-commerce orders.
+- 👥 Explored customer purchasing behavior and repeat customer patterns.
+- 🛍️ Identified top-performing product categories and sellers.
+- 💳 Analyzed payment methods and installment patterns.
+- 🚚 Evaluated delivery performance, delays, and customer locations.
+- ⭐ Examined customer review scores and satisfaction trends.
+- 🧹 Performed data cleaning and transformation using Python, NumPy, and Pandas.
+- 🗄️ Wrote SQL queries to extract meaningful business insights.
+- 📊 Developed a 7-page interactive Power BI dashboard.
 ---
 
 ## 🎯 2. Business Objectives
