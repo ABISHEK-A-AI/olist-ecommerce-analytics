@@ -224,6 +224,18 @@ Saved the transformed datasets as CSV files for further analysis.
 - Created visualizations to monitor business KPIs.
 - Analyzed customer, product, seller, payment, delivery, and review performance.
 - Presented key business findings through interactive dashboards.
+  
+## 🏗️ Project Architecture
+
+```mermaid
+flowchart TD
+    A["Olist Raw Datasets"] --> B["Python & NumPy"]
+    B --> C["Pandas Data Cleaning"]
+    C --> D["Data Transformation"]
+    D --> E["MySQL Database"]
+    E --> F["SQL Business Analysis"]
+    F --> G["Power BI Dashboard"]
+    G --> H["Business Insights"]
 
 ## 📊 7. Power BI Dashboard Pages
 
