@@ -11,7 +11,6 @@ This project analyzes the **Olist Brazilian E-Commerce dataset** to understand b
 The project demonstrates an end-to-end data analytics workflow, from raw data exploration and cleaning to SQL analysis and interactive Power BI dashboards.
 
 ## 📸 Power BI Dashboard Preview
-## 📸 Power BI Dashboard Preview
 
 <table>
   <tr>
