@@ -51,6 +51,17 @@ Using **Python, NumPy, Pandas, MySQL, SQL, and Power BI**, this project follows 
 
 The primary goal is to demonstrate practical data analytics skills through real-world data exploration, cleaning, transformation, database integration, SQL analysis, and visualization.
 
+## 🌟 Key Project Highlights
+
+- 📊 Analyzed approximately 100,000 real-world e-commerce orders.
+- 🧹 Performed data cleaning and preprocessing across multiple related datasets.
+- ⚡ Optimized Pandas data types to improve memory efficiency.
+- 🔄 Developed multiple analytical datasets using Python and Pandas.
+- 🗄️ Integrated 17 analytical tables into MySQL.
+- 📝 Created 9 SQL business analysis queries.
+- 📈 Developed 7 interactive Power BI dashboard pages.
+- 💡 Identified important business insights related to sales, customers, products, sellers, payments, delivery, and customer satisfaction.
+
 ## 🎯 2. Business Objectives
 
 The main objectives of this project are:
