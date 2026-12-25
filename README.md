@@ -11,43 +11,42 @@ This project analyzes the **Olist Brazilian E-Commerce dataset** to understand b
 The project demonstrates an end-to-end data analytics workflow, from raw data exploration and cleaning to SQL analysis and interactive Power BI dashboards.
 
 ## 📸 Power BI Dashboard Preview
-## 📸 Power BI Dashboard Preview
 
 <table>
   <tr>
     <td align="center">
       <h3>1. Executive Overview</h3>
-      <img src="Screenshots/01_executive_overview.png" width="450">
+      <img src="Screenshots/01_executive_overview.png" width="350">
     </td>
     <td align="center">
       <h3>2. Customer Analytics</h3>
-      <img src="Screenshots/02_customer_analytics.png" width="450">
+      <img src="Screenshots/02_customer_analytics.png" width="350">
     </td>
   </tr>
   <tr>
     <td align="center">
       <h3>3. Product Analytics</h3>
-      <img src="Screenshots/03_product_analytics.png" width="450">
+      <img src="Screenshots/03_product_analytics.png" width="350">
     </td>
     <td align="center">
       <h3>4. Seller Analytics</h3>
-      <img src="Screenshots/04_seller_analytics.png" width="450">
+      <img src="Screenshots/04_seller_analytics.png" width="350">
     </td>
   </tr>
   <tr>
     <td align="center">
       <h3>5. Payment Analytics</h3>
-      <img src="Screenshots/05_payment_analytics.png" width="450">
+      <img src="Screenshots/05_payment_analytics.png" width="350">
     </td>
     <td align="center">
       <h3>6. Delivery Analytics</h3>
-      <img src="Screenshots/06_delivery_analytics.png" width="450">
+      <img src="Screenshots/06_delivery_analytics.png" width="350">
     </td>
   </tr>
   <tr>
     <td align="center">
       <h3>7. Review Analytics</h3>
-      <img src="Screenshots/07_review_analytics.png" width="450">
+      <img src="Screenshots/07_review_analytics.png" width="350">
     </td>
     <td></td>
   </tr>
