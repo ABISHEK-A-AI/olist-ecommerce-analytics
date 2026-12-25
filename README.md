@@ -15,22 +15,25 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
 </p>
+
+---
+
 ## 📑 Table of Contents
 
 - [📌 Project Overview](#-1-project-overview)
 - [🎯 Business Objectives](#-2-business-objectives)
-- [🗂️ Dataset](#️-3-dataset)
-- [🛠️ Technology Stack](#️-4-technology-stack)
+- [🗂️ Dataset](#-3-dataset)
+- [🛠️ Technology Stack](#-4-technology-stack)
 - [📁 Project Structure](#-5-project-structure)
-- [⚙️ Project Workflow](#️-6-project-workflow)
+- [⚙️ Project Workflow](#-6-project-workflow)
 - [📊 Power BI Dashboard Pages](#-7-power-bi-dashboard-pages)
 - [💡 Key Business Findings](#-8-key-business-findings)
-- [⚠️ Important Data Considerations](#️-9-important-data-considerations)
+- [⚠️ Important Data Considerations](#-9-important-data-considerations)
 - [🚀 How to Reproduce the Project](#-10-how-to-reproduce-the-project)
 - [🏁 Conclusion](#-11-conclusion)
 
 ---
----
+
 ## 📌 1. Project Overview
 
 This project focuses on analyzing the **Brazilian E-Commerce Public Dataset by Olist** to evaluate business performance and uncover meaningful insights across different operational areas.
@@ -138,12 +141,14 @@ Olist_Ecommerce_Project/
 │
 ├── .gitignore
 └── README.md
+```
 
 ## ⚙️ 6. Project Workflow
 
 This project follows a structured end-to-end data analytics workflow, starting from raw data exploration and ending with interactive business dashboards.
 
 ### 🔍 Step 1: Data Exploration
+
 - Loaded multiple raw CSV datasets using Pandas.
 - Examined dataset dimensions, columns, and data types.
 - Analyzed missing values and duplicate records.
@@ -151,6 +156,7 @@ This project follows a structured end-to-end data analytics workflow, starting f
 - Investigated data quality issues and inconsistencies.
 
 ### 🧹 Step 2: Data Cleaning
+
 - Removed exact duplicate geolocation records.
 - Converted date columns into appropriate datetime formats.
 - Optimized data types to reduce memory consumption.
@@ -160,6 +166,7 @@ This project follows a structured end-to-end data analytics workflow, starting f
 - Reconciled order item values against payment records.
 
 ### 🔄 Step 3: Data Transformation
+
 Created structured analytical datasets for different business areas:
 
 - Order Analytics
@@ -175,12 +182,14 @@ Created structured analytical datasets for different business areas:
 Saved the transformed datasets as CSV files for further analysis.
 
 ### 🗄️ Step 4: MySQL Integration
+
 - Connected Python to MySQL using SQLAlchemy and PyMySQL.
 - Created the `olist_analytics` database.
 - Loaded 17 analytical tables into MySQL.
 - Used SQL queries to analyze business performance.
 
 ### 📈 Step 5: Power BI Visualization
+
 - Connected Power BI to the MySQL database.
 - Developed seven interactive dashboard pages.
 - Created visualizations to monitor business KPIs.
@@ -206,37 +215,37 @@ The Power BI dashboard contains seven analytical pages, each designed to examine
 <table>
   <tr>
     <td align="center">
-      <b>1. Executive Overview</b><br>
+      <b>1. Executive Overview</b><br><br>
       <img src="Screenshots/01_executive_overview.png" width="400">
     </td>
     <td align="center">
-      <b>2. Customer Analytics</b><br>
+      <b>2. Customer Analytics</b><br><br>
       <img src="Screenshots/02_customer_analytics.png" width="400">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>3. Product Analytics</b><br>
+      <b>3. Product Analytics</b><br><br>
       <img src="Screenshots/03_product_analytics.png" width="400">
     </td>
     <td align="center">
-      <b>4. Seller Analytics</b><br>
+      <b>4. Seller Analytics</b><br><br>
       <img src="Screenshots/04_seller_analytics.png" width="400">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>5. Payment Analytics</b><br>
+      <b>5. Payment Analytics</b><br><br>
       <img src="Screenshots/05_payment_analytics.png" width="400">
     </td>
     <td align="center">
-      <b>6. Delivery Analytics</b><br>
+      <b>6. Delivery Analytics</b><br><br>
       <img src="Screenshots/06_delivery_analytics.png" width="400">
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <b>7. Review Analytics</b><br>
+      <b>7. Review Analytics</b><br><br>
       <img src="Screenshots/07_review_analytics.png" width="400">
     </td>
   </tr>
@@ -300,6 +309,59 @@ Follow these steps to reproduce the analysis on your local machine.
 ```bash
 git clone https://github.com/ABISHEK-A-AI/olist-ecommerce-analytics.git
 cd olist-ecommerce-analytics
+```
+
+### 2️⃣ Download the Dataset
+
+- Download the Brazilian E-Commerce Public Dataset from Kaggle.
+- Extract the CSV files.
+- Place the original CSV files inside the `Data/raw/` directory.
+
+### 3️⃣ Install Required Libraries
+
+```bash
+pip install numpy pandas sqlalchemy pymysql jupyter
+```
+
+### 4️⃣ Run Jupyter Notebooks
+
+Start Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Execute the notebooks in the following order:
+
+1. `01_data_exploration.ipynb`
+2. `02_data_cleaning.ipynb`
+3. `03_data_transformation.ipynb`
+4. `04_business_analysis.ipynb`
+
+### 5️⃣ Configure MySQL
+
+- Install and start MySQL Server.
+- Create a database named `olist_analytics`.
+- Configure your own database connection credentials.
+- Load the processed analytical datasets into MySQL.
+
+### 6️⃣ Execute SQL Analysis
+
+Open `sql/business_analysis.sql` and execute the queries using your MySQL client.
+
+### 7️⃣ Open the Power BI Dashboard
+
+- Open the Power BI report.
+- Configure the MySQL connection using your local database credentials.
+- Refresh the data.
+- Explore all seven dashboard pages.
+
+### ⚠️ Important Notes
+
+- Use your own local file paths and database credentials.
+- Do not upload passwords, database credentials, or other sensitive information to GitHub.
+- The raw dataset is not included in this repository. Download it separately from Kaggle.
+- Ensure that the required Python libraries and MySQL Server are installed before running the project.
 
 ## 🏁 11. Conclusion
 
@@ -321,7 +383,3 @@ Through this project, raw e-commerce data was explored, cleaned, transformed, an
 This project strengthened practical data analytics skills by working with a real-world, multi-table e-commerce dataset and addressing data quality challenges.
 
 ⭐ If you find this project interesting, feel free to explore the notebooks, SQL queries, and dashboard screenshots!
-
----
-
-**⭐ If you find this project interesting, feel free to explore the notebooks, SQL queries, and dashboard screenshots!**
