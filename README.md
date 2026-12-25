@@ -10,6 +10,31 @@ This project analyzes the **Olist Brazilian E-Commerce dataset** to understand b
 
 The project demonstrates an end-to-end data analytics workflow, from raw data exploration and cleaning to SQL analysis and interactive Power BI dashboards.
 
+## 📸 Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Screenshots/01_executive_overview.png)
+
+### 2. Customer Analytics
+![Customer Analytics](Screenshots/02_customer_analytics.png)
+
+### 3. Product Analytics
+![Product Analytics](Screenshots/03_product_analytics.png)
+
+### 4. Seller Analytics
+![Seller Analytics](Screenshots/04_seller_analytics.png)
+
+### 5. Payment Analytics
+![Payment Analytics](Screenshots/05_payment_analytics.png)
+
+### 6. Delivery Analytics
+![Delivery Analytics](Screenshots/06_delivery_analytics.png)
+
+### 7. Review Analytics
+![Review Analytics](Screenshots/07_review_analytics.png)
+
+---
+
 ## 🎯 2. Business Objectives
 
 - Analyze overall sales and order performance.
