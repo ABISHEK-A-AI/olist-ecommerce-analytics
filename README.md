@@ -13,7 +13,9 @@ The project demonstrates an end-to-end data analytics workflow, from raw data ex
 ## 📸 Power BI Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](Screenshots/01_executive_overview.png)
+<h3>1. Executive Overview</h3>
+
+<img src="Screenshots/01_executive_overview.png" width="700">
 
 ### 2. Customer Analytics
 ![Customer Analytics](Screenshots/02_customer_analytics.png)
