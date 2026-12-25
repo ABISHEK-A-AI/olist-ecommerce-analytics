@@ -1,0 +1,4 @@
+sentiment_category,total_reviews,average_score,percentage
+Negative,14575,1.2161921097770154,14.69
+Neutral,8179,3.0,8.24
+Positive,76470,4.749679612920099,77.07

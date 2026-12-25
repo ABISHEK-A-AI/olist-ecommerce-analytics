@@ -1,0 +1,6 @@
+installment_category,total_records,unique_orders,total_payment,average_payment
+2-6 Installments,39131,39024,6018080.55,153.7931703764279
+Single Payment,52546,49060,5907233.36,112.42022913256956
+7-12 Installments,12022,11988,4006830.67,333.2915213774746
+Above 12 Installments,185,185,76538.91,413.72383783783783
+Other,2,2,188.63,94.315

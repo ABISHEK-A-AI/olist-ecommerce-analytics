@@ -1,0 +1,9 @@
+Metric,Value
+Total delivered orders,96478.0
+Orders with valid delivery dates,96470.0
+Average actual delivery days,12.56
+Average estimated delivery days,23.74
+Average delivery delay days,-11.18
+On-time or early deliveries,88644.0
+Late deliveries,7826.0
+Unknown delivery performance,8.0

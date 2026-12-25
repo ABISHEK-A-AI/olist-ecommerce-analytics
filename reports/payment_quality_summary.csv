@@ -1,0 +1,8 @@
+Metric,Count,Status
+Unique orders in order_items,98666,Validated
+Unique orders in payments,99440,Validated
+Orders with items but no payments,1,Investigated
+Payment orders without items,775,Investigated
+Matched orders,98365,Reconciled
+Numerical mismatches,300,Requires investigation
+Missing payment totals,1,Investigated
