@@ -203,40 +203,44 @@ The Power BI dashboard contains seven analytical pages, each designed to examine
 
 ### 🖼️ Dashboard Previews
 
-#### 1. Executive Overview
-<p align="center">
-  <img src="Screenshots/01_executive_overview.png" width="700">
-</p>
-
-#### 2. Customer Analytics
-<p align="center">
-  <img src="Screenshots/02_customer_analytics.png" width="700">
-</p>
-
-#### 3. Product Analytics
-<p align="center">
-  <img src="Screenshots/03_product_analytics.png" width="700">
-</p>
-
-#### 4. Seller Analytics
-<p align="center">
-  <img src="Screenshots/04_seller_analytics.png" width="700">
-</p>
-
-#### 5. Payment Analytics
-<p align="center">
-  <img src="Screenshots/05_payment_analytics.png" width="700">
-</p>
-
-#### 6. Delivery Analytics
-<p align="center">
-  <img src="Screenshots/06_delivery_analytics.png" width="700">
-</p>
-
-#### 7. Review Analytics
-<p align="center">
-  <img src="Screenshots/07_review_analytics.png" width="700">
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <b>1. Executive Overview</b><br>
+      <img src="Screenshots/01_executive_overview.png" width="400">
+    </td>
+    <td align="center">
+      <b>2. Customer Analytics</b><br>
+      <img src="Screenshots/02_customer_analytics.png" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>3. Product Analytics</b><br>
+      <img src="Screenshots/03_product_analytics.png" width="400">
+    </td>
+    <td align="center">
+      <b>4. Seller Analytics</b><br>
+      <img src="Screenshots/04_seller_analytics.png" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>5. Payment Analytics</b><br>
+      <img src="Screenshots/05_payment_analytics.png" width="400">
+    </td>
+    <td align="center">
+      <b>6. Delivery Analytics</b><br>
+      <img src="Screenshots/06_delivery_analytics.png" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>7. Review Analytics</b><br>
+      <img src="Screenshots/07_review_analytics.png" width="400">
+    </td>
+  </tr>
+</table>
 
 ## 💡 8. Key Business Findings
 
